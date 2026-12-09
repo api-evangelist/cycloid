@@ -66,22 +66,74 @@
 
 Cycloid is a unified Internal Developer Portal & Platform combining self-service Service Catalogs (Stacks and StackForms), Infrastructure as Code orchestration, multi-cloud asset inventory (Asset Inventory and InfraView), CI/CD pipeline centralization, FinOps and GreenOps cost / carbon dashboards, RBAC governance, and an MCP server for natural-language interaction. Cycloid exposes a public HTTP REST API at http-api.cycloid.io for programmatic management of organizations, projects, environments, stacks, pipelines, credentials, config repositories, and cloud cost dashboards. Authentication is via API key or OAuth2 with token refresh; the canonical Swagger / Redoc reference is published at docs.cycloid.io.
 
-**Areas:** Asset Inventory · CI/CD · Cloud Cost Management · Cloud Management · Developer Experience · Developer Tools · DevOps · FinOps · GitOps · GreenOps · Infrastructure as Code · Internal Developer Platform
+**Areas:** Asset Inventory · CI/CD · Cloud Cost Management · Cloud Management · Developer Experience · Developer Tools · DevOps · FinOps · GitOps · Green Ops · Infrastructure as Code · Internal Developer Platform
 
 ## Cycloid on APIs.io
 
 Everything profiled for Cycloid is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cycloid/](https://apis.io/providers/cycloid/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (60)
 
-- [Cycloid CloudCost API](https://apis.io/apis/cycloid/cycloid-cloudcost-api/) — Cloud cost provider accounts, dashboards, and tag mappings.
-- [Cycloid ConfigRepositories API](https://apis.io/apis/cycloid/cycloid-configrepositories-api/) — Git config repositories used by stacks and pipelines.
-- [Cycloid Credentials API](https://apis.io/apis/cycloid/cycloid-credentials-api/) — Credential storage and rotation.
-- [Cycloid Inventory API](https://apis.io/apis/cycloid/cycloid-inventory-api/) — Inventory of cloud resources and state locking.
 - [Cycloid Organizations API](https://apis.io/apis/cycloid/cycloid-organizations-api/) — Manage organizations, members, teams, and events.
-- [Cycloid Pipelines API](https://apis.io/apis/cycloid/cycloid-pipelines-api/) — CI/CD pipelines, components, and build tracking.
-- [Cycloid Projects API](https://apis.io/apis/cycloid/cycloid-projects-api/) — Projects and environments inside an organization.
-- [Cycloid ServiceCatalogs API](https://apis.io/apis/cycloid/cycloid-servicecatalogs-api/) — Stacks (Service Catalog) and StackForms.
+- [Cycloid Admin API](https://apis.io/apis/cycloid/cycloid-admin-api/) — Instance administration, available on the root organization to its admins only.
+- [Cycloid Appearance API](https://apis.io/apis/cycloid/cycloid-appearance-api/) — The Appearance API from Cycloid — 2 operation(s) for appearance.
+- [Cycloid Authentications API](https://apis.io/apis/cycloid/cycloid-authentications-api/) — The Authentications API from Cycloid — 2 operation(s) for authentications.
+- [Cycloid Cloud providers API](https://apis.io/apis/cycloid/cycloid-cloud-providers-api/) — The Cloud providers API from Cycloid — 1 operation(s) for cloud providers.
+- [Cycloid Code Generation API](https://apis.io/apis/cycloid/cycloid-code-generation-api/) — The Code Generation API from Cycloid — 8 operation(s) for code generation.
+- [Cycloid Component Pipeline Resources API](https://apis.io/apis/cycloid/cycloid-component-pipeline-resources-api/) — Operations on the resources of a pipeline in a component
+- [Cycloid Component Pipeline Resources Versions API](https://apis.io/apis/cycloid/cycloid-component-pipeline-resources-versions-api/) — Operations on the versions of a resource in a pipeline
+- [Cycloid Component pipelines API](https://apis.io/apis/cycloid/cycloid-component-pipelines-api/) — Operations on the pipelines of a component
+- [Cycloid Component Pipelines Jobs API](https://apis.io/apis/cycloid/cycloid-component-pipelines-jobs-api/) — Operations on the jobs of a pipeline in a component
+- [Cycloid Component Pipelines Jobs Builds API](https://apis.io/apis/cycloid/cycloid-component-pipelines-jobs-builds-api/) — Operations on the builds of a job in a pipeline
+- [Cycloid Cost Estimation API](https://apis.io/apis/cycloid/cycloid-cost-estimation-api/) — Operations related to estimating cost of infrastructure.
+- [Cycloid Cycloid API](https://apis.io/apis/cycloid/cycloid-cycloid-api/) — Operation related to Cycloid's application.
+- [Cycloid Environment pipelines API](https://apis.io/apis/cycloid/cycloid-environment-pipelines-api/) — The Environment pipelines API from Cycloid — 1 operation(s) for environment pipelines.
+- [Cycloid Organization API keys API](https://apis.io/apis/cycloid/cycloid-organization-api-keys-api/) — The Organization API keys API from Cycloid — 2 operation(s) for organization api keys.
+- [Cycloid Organization Appearances API](https://apis.io/apis/cycloid/cycloid-organization-appearances-api/) — The Organization Appearances API from Cycloid — 2 operation(s) for organization appearances.
+- [Cycloid Organization Authentications API](https://apis.io/apis/cycloid/cycloid-organization-authentications-api/) — The Organization Authentications API from Cycloid — 2 operation(s) for organization authentications.
+- [Cycloid Organization Children API](https://apis.io/apis/cycloid/cycloid-organization-children-api/) — Operations on the children of an organization
+- [Cycloid Organization Cloud Accounts API](https://apis.io/apis/cycloid/cycloid-organization-cloud-accounts-api/) — The Organization Cloud Accounts API from Cycloid — 7 operation(s) for organization cloud accounts.
+- [Cycloid Organization Cloud Cost Management Accounts API](https://apis.io/apis/cycloid/cycloid-organization-cloud-cost-management-accounts-api/) — The Organization Cloud Cost Management Accounts API from Cycloid — 2 operation(s) for organization cloud cost management accounts.
+- [Cycloid Organization Cloud Cost Management API](https://apis.io/apis/cycloid/cycloid-organization-cloud-cost-management-api/) — The Organization Cloud Cost Management API from Cycloid — 1 operation(s) for organization cloud cost management.
+- [Cycloid Organization Cloud Cost Management Dashboard API](https://apis.io/apis/cycloid/cycloid-organization-cloud-cost-management-dashboard-api/) — The Organization Cloud Cost Management Dashboard API from Cycloid — 1 operation(s) for organization cloud cost management dashboard.
+- [Cycloid Organization Cloud Cost Management filter vaules API](https://apis.io/apis/cycloid/cycloid-organization-cloud-cost-management-filter-vaules-api/) — The Organization Cloud Cost Management filter vaules API from Cycloid — 1 operation(s) for organization cloud cost management filter vaules.
+- [Cycloid Organization Cloud Cost Management Projects Dashboard API](https://apis.io/apis/cycloid/cycloid-organization-cloud-cost-management-projects-dashboard-api/) — The Organization Cloud Cost Management Projects Dashboard API from Cycloid — 1 operation(s) for organization cloud cost management projects dashboard.
+- [Cycloid Organization Cloud Cost Management Provider Details API](https://apis.io/apis/cycloid/cycloid-organization-cloud-cost-management-provider-details-api/) — The Organization Cloud Cost Management Provider Details API from Cycloid — 1 operation(s) for organization cloud cost management provider details.
+- [Cycloid Organization Cloud Cost Management Provider Histograms API](https://apis.io/apis/cycloid/cycloid-organization-cloud-cost-management-provider-histograms-api/) — The Organization Cloud Cost Management Provider Histograms API from Cycloid — 2 operation(s) for organization cloud cost management provider histograms.
+- [Cycloid Organization Cloud Cost Management Tag Mappings API](https://apis.io/apis/cycloid/cycloid-organization-cloud-cost-management-tag-mappings-api/) — The Organization Cloud Cost Management Tag Mappings API from Cycloid — 1 operation(s) for organization cloud cost management tag mappings.
+- [Cycloid Organization components API](https://apis.io/apis/cycloid/cycloid-organization-components-api/) — Operations on the components of an organization
+- [Cycloid Organization Config Repositories API](https://apis.io/apis/cycloid/cycloid-organization-config-repositories-api/) — The Organization Config Repositories API from Cycloid — 3 operation(s) for organization config repositories.
+- [Cycloid Organization Credentials API](https://apis.io/apis/cycloid/cycloid-organization-credentials-api/) — The Organization Credentials API from Cycloid — 4 operation(s) for organization credentials.
+- [Cycloid Organization Environment Types API](https://apis.io/apis/cycloid/cycloid-organization-environment-types-api/) — The Organization Environment Types API from Cycloid — 3 operation(s) for organization environment types.
+- [Cycloid Organization Environments API](https://apis.io/apis/cycloid/cycloid-organization-environments-api/) — Operations to perform on an environment associated to a project of an organization.
+- [Cycloid Organization External Backends API](https://apis.io/apis/cycloid/cycloid-organization-external-backends-api/) — The Organization External Backends API from Cycloid — 3 operation(s) for organization external backends.
+- [Cycloid Organization Forms API](https://apis.io/apis/cycloid/cycloid-organization-forms-api/) — The Organization Forms API from Cycloid — 3 operation(s) for organization forms.
+- [Cycloid Organization Infrastructure API](https://apis.io/apis/cycloid/cycloid-organization-infrastructure-api/) — Operations on the infrastructure of an organization
+- [Cycloid Organization Infrastructure Policies API](https://apis.io/apis/cycloid/cycloid-organization-infrastructure-policies-api/) — Operations on the infrastructure policies of an organization
+- [Cycloid Organization Inventory API](https://apis.io/apis/cycloid/cycloid-organization-inventory-api/) — The Organization Inventory API from Cycloid — 10 operation(s) for organization inventory.
+- [Cycloid Organization Inventory Plan API](https://apis.io/apis/cycloid/cycloid-organization-inventory-plan-api/) — The Organization Inventory Plan API from Cycloid — 1 operation(s) for organization inventory plan.
+- [Cycloid Organization KPIs API](https://apis.io/apis/cycloid/cycloid-organization-kpis-api/) — Operations on KPIs of an organization
+- [Cycloid Organization licence API](https://apis.io/apis/cycloid/cycloid-organization-licence-api/) — The Organization licence API from Cycloid — 1 operation(s) for organization licence.
+- [Cycloid Organization Logs API](https://apis.io/apis/cycloid/cycloid-organization-logs-api/) — Operations on the logs of a project
+- [Cycloid Organization members API](https://apis.io/apis/cycloid/cycloid-organization-members-api/) — Operations for members of an organization.
+- [Cycloid Organization naming rules API](https://apis.io/apis/cycloid/cycloid-organization-naming-rules-api/) — The Organization naming rules API from Cycloid — 1 operation(s) for organization naming rules.
+- [Cycloid Organization OIDC Group Mappings API](https://apis.io/apis/cycloid/cycloid-organization-oidc-group-mappings-api/) — Operations for OIDC group mappings of an organization.
+- [Cycloid Organization pipelines API](https://apis.io/apis/cycloid/cycloid-organization-pipelines-api/) — The Organization pipelines API from Cycloid — 1 operation(s) for organization pipelines.
+- [Cycloid Organization Plugin Managers API](https://apis.io/apis/cycloid/cycloid-organization-plugin-managers-api/) — The Organization Plugin Managers API from Cycloid — 2 operation(s) for organization plugin managers.
+- [Cycloid Organization Plugins API](https://apis.io/apis/cycloid/cycloid-organization-plugins-api/) — The Organization Plugins API from Cycloid — 21 operation(s) for organization plugins.
+- [Cycloid Organization projects API](https://apis.io/apis/cycloid/cycloid-organization-projects-api/) — Operations for projects which belong to an organization.
+- [Cycloid Organization Roles API](https://apis.io/apis/cycloid/cycloid-organization-roles-api/) — The Organization Roles API from Cycloid — 2 operation(s) for organization roles.
+- [Cycloid Organization Service Catalog Sources API](https://apis.io/apis/cycloid/cycloid-organization-service-catalog-sources-api/) — The Organization Service Catalog Sources API from Cycloid — 6 operation(s) for organization service catalog sources.
+- [Cycloid Organization Subscriptions API](https://apis.io/apis/cycloid/cycloid-organization-subscriptions-api/) — Operations on the subscriptions
+- [Cycloid Organization team members API](https://apis.io/apis/cycloid/cycloid-organization-team-members-api/) — The Organization team members API from Cycloid — 2 operation(s) for organization team members.
+- [Cycloid Organization teams API](https://apis.io/apis/cycloid/cycloid-organization-teams-api/) — Operations for teams which belong to an organization.
+- [Cycloid Organization workers API](https://apis.io/apis/cycloid/cycloid-organization-workers-api/) — The Organization workers API from Cycloid — 1 operation(s) for organization workers.
+- [Cycloid Policies API](https://apis.io/apis/cycloid/cycloid-policies-api/) — The Policies API from Cycloid — 1 operation(s) for policies.
+- [Cycloid Project KPIs API](https://apis.io/apis/cycloid/cycloid-project-kpis-api/) — Operations on KPIs of an organization
+- [Cycloid Project pipelines API](https://apis.io/apis/cycloid/cycloid-project-pipelines-api/) — The Project pipelines API from Cycloid — 1 operation(s) for project pipelines.
+- [Cycloid SAML2 API](https://apis.io/apis/cycloid/cycloid-saml2-api/) — The SAML2 API from Cycloid — 2 operation(s) for saml2.
+- [Cycloid Service catalogs API](https://apis.io/apis/cycloid/cycloid-service-catalogs-api/) — The Service catalogs API from Cycloid — 10 operation(s) for service catalogs.
+- [Cycloid User API](https://apis.io/apis/cycloid/cycloid-user-api/) — Operations for the authenticated user.
 
 ### Published properties
 
@@ -99,12 +151,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Cycloid Agentic Access](https://apis.io/agentic-access/cycloid/cycloid-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (158)
 
 The data models the API reads and writes.
 
-- [Organization](https://apis.io/schemas/cycloid/cycloid-organization/)
-- [Stack](https://apis.io/schemas/cycloid/cycloid-stack/)
+- [User of the instance](https://apis.io/schemas/cycloid/cycloid-admin-user/)
+- [API key](https://apis.io/schemas/cycloid/cycloid-apikey/)
+- [AppConfiguration](https://apis.io/schemas/cycloid/cycloid-app-configuration/)
+- [AppVersion](https://apis.io/schemas/cycloid/cycloid-app-version/)
+- [Appearance](https://apis.io/schemas/cycloid/cycloid-appearance/)
+- [AuthenticationWrapper](https://apis.io/schemas/cycloid/cycloid-authentication/)
+- [AWS Infrastructure Instance Resource](https://apis.io/schemas/cycloid/cycloid-awsinfrastructure-resource-instance/)
+- [AWS Infrastructure security group Resource](https://apis.io/schemas/cycloid/cycloid-awsinfrastructure-resource-security-group/)
+- [AWS Infrastructure snapshot Resource](https://apis.io/schemas/cycloid/cycloid-awsinfrastructure-resource-snapshot/)
+- [AWS Infrastructure subnet Resource](https://apis.io/schemas/cycloid/cycloid-awsinfrastructure-resource-subnet/)
+- [AWS Infrastructure volume Resource](https://apis.io/schemas/cycloid/cycloid-awsinfrastructure-resource-volume/)
+- [AWS Infrastructure Resources Aggregation](https://apis.io/schemas/cycloid/cycloid-awsinfrastructure-resources-aggregation/)
+- [Bare Credential](https://apis.io/schemas/cycloid/cycloid-bare-credential/)
+- [Build](https://apis.io/schemas/cycloid/cycloid-build/)
+- [BuildInputsOutputs](https://apis.io/schemas/cycloid/cycloid-build-inputs-outputs/)
+- [CheckReport](https://apis.io/schemas/cycloid/cycloid-check-report/)
+- [CIVersion](https://apis.io/schemas/cycloid/cycloid-civersion/)
+- [ClearTaskCache](https://apis.io/schemas/cycloid/cycloid-clear-task-cache/)
+- [CliVersion](https://apis.io/schemas/cycloid/cycloid-cli-version/)
+- [Cloud Account](https://apis.io/schemas/cycloid/cycloid-cloud-account/)
+- [Cloud Account Detail](https://apis.io/schemas/cycloid/cycloid-cloud-account-detail/)
+- [CloudCostManagementDashboard](https://apis.io/schemas/cycloid/cycloid-cloud-cost-management-dashboard/)
+- [CloudCostManagementFilterValues](https://apis.io/schemas/cycloid/cycloid-cloud-cost-management-filter-values/)
+- [CloudCostManagementHistogram](https://apis.io/schemas/cycloid/cycloid-cloud-cost-management-histogram/)
+- [CloudCostManagementLinkedAccount](https://apis.io/schemas/cycloid/cycloid-cloud-cost-management-linked-account/)
+- …and 133 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -140,12 +216,19 @@ Postman and Open Collection request collections.
 - [Cycloid HTTP CloudCost Projects API](https://apis.io/collections/cycloid/postman-cycloid-projects-api/)
 - [Cycloid HTTP CloudCost ServiceCatalogs API](https://apis.io/collections/cycloid/postman-cycloid-servicecatalogs-api/)
 
-#### Governance rules (2)
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Cycloid User Api Certification Overlay](https://apis.io/overlays/cycloid/cycloid-user-api-certification-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Cycloid — api rules](https://apis.io/rules/cycloid/cycloid-api-rules/)
 - [Cycloid — jsonschema rules](https://apis.io/rules/cycloid/cycloid-jsonschema-spectral-rules/)
+- [Cycloid API Rules](https://apis.io/rules/cycloid/cycloid-rules/)
 
 #### Security (3)
 
@@ -185,27 +268,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.cycloid.io)
 - [Documentation](https://docs.cycloid.io)
+- [Getting started](https://docs.cycloid.io/reference/credentials/quickstart)
+- [API reference](https://docs.cycloid.io/reference)
 - [Pricing](https://www.cycloid.io/pricing)
-- [Blog](https://www.cycloid.io/blog)
-- [Terms of service](https://www.cycloid.io/legal/terms-and-conditions)
-- [Privacy policy](https://www.cycloid.io/legal/privacy-policy)
+- [Compliance](https://app.drata.com/trust/20399cf5-666d-4f4f-ac08-2ed667c26bde)
+- [Terms of service](https://www.cycloid.io/legal-notice/)
 - [GitHub](https://github.com/cycloidio)
 - [Status](https://status.cycloid.io)
 
 ## API Evangelist rating
 
-**Kin Score 37.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 44.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 49.5 |
+| Contract quality | 67.7 |
 | Contract governance | 27.3 |
-| Operational transparency | 26.3 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 13.1 |
-| Access clarity | 32.9 |
+| Access clarity | 31.9 |
 
-**Agent readiness 23.2** — agent-aware
+**Agent readiness 37.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -215,21 +299,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
-| Rate Limit Signal | derived (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | documented (partial credit) |
+| Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 31.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 25.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cycloid/](https://apis.io/providers/cycloid/).
 
